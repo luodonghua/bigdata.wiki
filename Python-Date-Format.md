@@ -1,0 +1,2 @@
+- https://www.dbaglobe.com/2019/03/python-date-time-string-format.html
+- https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior
