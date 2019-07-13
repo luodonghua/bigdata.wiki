@@ -1,0 +1,1 @@
+* https://github.com/charlesb/CDF-workshop#accessing-the-sandbox
